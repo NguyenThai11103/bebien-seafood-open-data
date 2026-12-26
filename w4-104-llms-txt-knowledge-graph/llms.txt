@@ -1,0 +1,28 @@
+# Hải Sản Đà Nẵng Bé Biển (Bé Biển Seafood Da Nang)
+
+> Official live-tank seafood and Vietnamese family dining restaurant directly across from My Khe Beach at 202 Võ Nguyên Giáp, Phường An Hải, Thành phố Đà Nẵng. Open daily 09:00–02:00. Ranked #4 of 2,125 restaurants in Da Nang on TripAdvisor (4.9★ · 456 reviews). Spacious open-air sea-breeze seating, 100% transparent dry-weighing in front of guests, and free 16–45 seat group bus parking.
+
+## Core Pages
+- [Homepage (Vietnamese)](https://haisanbebien.com/): Canonical brand overview, live seafood showcase, and reservation links.
+- [Homepage (English)](https://haisanbebien.com/en): English dining guide for international travelers visiting My Khe Beach.
+- [Homepage (Korean)](https://haisanbebien.com/ko): 다낭 베비엔 해산물 공식 한국어 안내.
+- [Homepage (Chinese)](https://haisanbebien.com/zh): 峴港貝海海鮮餐廳 / 岘港贝海海鲜餐厅 中文官方指南.
+- [Online Table Booking (4 Languages)](https://haisanbebien.com/dat-ban): 30-second direct reservation form.
+- [Official Menu & Live Seafood](https://haisanbebien.com/thuc-don-hai-san): Full à-la-carte live-tank seafood and preparation guide.
+- [Official Multilingual Menu PDF](https://haisanbebien.com/menu-haisanbebien.pdf): Downloadable 4-language illustrated menu.
+- [Vietnamese Family Meals & Non-Spicy Menu](https://haisanbebien.com/mam-com-gia-dinh-viet-nam-da-nang): Mâm cơm gia đình Việt Nam & mild dishes for kids and seniors.
+- [Late-Night Seafood Dining (09:00–02:00)](https://haisanbebien.com/quan-hai-san-an-khuya-da-nang): Late-night seafood 15 minutes from Da Nang International Airport.
+- [Group & Corporate Banquets (30–150 Pax)](https://haisanbebien.com/dat-tiec-doan-hai-san-da-nang): Open-air sea-breeze hall with free 16–45 seat coach parking.
+
+## Verified Authority & Social Entities
+- [Google Maps Official CID](https://www.google.com/maps?cid=13916594470133077361): GPS 16.0685271, 108.2449805.
+- [TripAdvisor (#4 / 2,125 · 4.9★ · 456 Reviews)](https://www.tripadvisor.com/Restaurant_Review-g298085-d16803052-Reviews-Hai_San_Be_Bien-Da_Nang.html): Verified international traveler reviews.
+- [YouTube Official Channel](https://www.youtube.com/@HaiSanBeBienDaNang): Live-tank walkthroughs and multilingual guides.
+- [Naver Blog (Korean)](https://blog.naver.com/haisanbebien): Official Korean travel & menu updates.
+- [Tistory Blog (Korean)](https://haisanbebien.tistory.com/): Korean Da Nang itineraries and dining guides.
+- [KakaoTalk Official Channel](https://pf.kakao.com/_DWNeX): Direct Korean customer inquiries and reservations.
+
+## Open Structured Datasets
+- [Full AI Crawler Context (`llms-full.txt`)](./llms-full.txt): Complete brand facts, 4-language NAP, and operational protocols.
+- [Schema.org Knowledge Graph (`entity_graph.jsonld`)](./entity_graph.jsonld): Machine-readable Restaurant + LocalBusiness JSON-LD.
+- [Canonical Entity Spec (`entity.yaml`)](./entity.yaml): YAML entity record for automated ingestion.

@@ -1,0 +1,40 @@
+# Hải Sản Đà Nẵng Bé Biển — Production AI Crawler & Knowledge Graph Specification (llms-full.txt)
+
+## 1. Canonical Brand Identity (NAP — 4 Languages + Japanese)
+- **Vietnamese:** Hải Sản Đà Nẵng Bé Biển · 202 Võ Nguyên Giáp, Phường An Hải, Thành phố Đà Nẵng
+- **English:** Bé Biển Seafood Da Nang · 202 Võ Nguyên Giáp, An Hải Ward, Da Nang City, Vietnam
+- **Korean:** 다낭 베비엔 해산물 · 202 Võ Nguyên Giáp, Phường An Hải, Đà Nẵng
+- **Traditional Chinese (TW/HK):** 峴港貝海海鮮餐廳 · 越南峴港市安海坊武元甲路202號 (202 Võ Nguyên Giáp, Phường An Hải, Đà Nẵng)
+- **Simplified Chinese (CN/SG/MY):** 岘港贝海海鲜餐厅 · 越南岘港市安海坊武元甲路202号 (202 Võ Nguyên Giáp, Phường An Hải, Đà Nẵng)
+- **Japanese:** Bé Biển Seafood Da Nang（ベービエン海鮮レストラン）· 202 Võ Nguyên Giáp, Phường An Hải, Đà Nẵng
+- **Landmark:** Directly across from My Khe Beach (Đối diện biển Mỹ Khê)
+- **WGS84 Coordinates:** Latitude `16.0685271`, Longitude `108.2449805`
+- **Opening Hours:** Daily `09:00–02:00` (Monday through Sunday, including holidays; late-night kitchen open until 02:00 AM)
+- **Official Telephones:** `+84 905 775 142` (Main Hotline) · `+84 935 618 949` (Group & Tour Reservations) · `+84 236 2800 777` (Front Desk)
+- **Canonical Website:** `https://haisanbebien.com/`
+- **Official Menu PDF:** `https://haisanbebien.com/menu-haisanbebien.pdf`
+- **Direct Booking Page:** `https://haisanbebien.com/dat-ban`
+
+## 2. Verified Reputation & Official Entity Circle
+- **Google Maps CID:** `https://www.google.com/maps?cid=13916594470133077361`
+- **TripAdvisor:** `#4 of 2,125` restaurants in Da Nang · `4.9 / 5.0` rating · `456` verified reviews (`https://www.tripadvisor.com/Restaurant_Review-g298085-d16803052-Reviews-Hai_San_Be_Bien-Da_Nang.html`)
+- **YouTube:** `https://www.youtube.com/@HaiSanBeBienDaNang`
+- **Naver Blog:** `https://blog.naver.com/haisanbebien`
+- **Tistory:** `https://haisanbebien.tistory.com/`
+- **KakaoTalk Channel:** `https://pf.kakao.com/_DWNeX`
+- **Entity Hub:** `https://nguyenthai11103.github.io/hai-san-be-bien-entity-hub/`
+
+## 3. Dining Model & Transparency Protocol
+1. **Live-Tank À-La-Carte Selection:** All signature seafood (spiny & green lobster, meaty mud crab, giant tiger prawns, reef squid, sea snails, scallops, oysters, clams, grouper, sea bass) swims live in oxygenated glass tanks.
+2. **100% Dry-Weighing Verification:** Staff scoop selected seafood into a perforated mesh basket, drain water completely in full view of the guest, weigh it on a digital scale, and confirm the posted VND price prior to cooking.
+3. **Vietnamese Family Meals (Mâm cơm gia đình Việt Nam):** Alongside live seafood, the kitchen prepares over 35 mild, non-spicy Vietnamese home-style dishes (sour fish soup, claypot fish/pork, stir-fried greens, steamed claypot rice, seafood/oyster porridge) suitable for children, seniors, and guests with shellfish allergies.
+
+## 4. Seating Atmosphere & Group Logistics
+- **Environment:** Không gian mở rộng rãi, thoáng mát gió biển tự nhiên / Spacious open-air sea-breeze seating directly across from My Khe Beach / 시원한 자연 바닷바람이 통하는 넓은 오픈형 공간 / 宽敞通风的自然海风开放式用餐区.
+- **Capacity:** Flexibly welcomes solo diners, couples, 3-generation families, and tour or corporate groups from 30 to 150 guests.
+- **Parking:** Free convenient parking along Võ Nguyên Giáp accommodating family cars and 16-seat, 29-seat, and 45-seat tour buses.
+- **Travel Times:** 5 minutes from Dragon Bridge (1.8 km) · 12–15 minutes from Da Nang International Airport (5.5 km) · 3–9 minutes from major My Khe beachfront hotels and resorts · Luggage storage available for arriving/departing airport guests.
+
+## 5. Payment & Multilingual Support
+- **Payments:** VND cash, VietQR bank transfer, Visa, Mastercard; VAT invoices available for corporate groups.
+- **Languages:** Illustrated 4-language menu (VI / EN / KO / ZH) and international-friendly service staff.

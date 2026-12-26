@@ -1,0 +1,57 @@
+schema_version: "1.0"
+updated_at: "2026-12-26"
+entity:
+  canonical_id: "https://haisanbebien.com/#restaurant"
+  types:
+    - Restaurant
+    - LocalBusiness
+  names:
+    vi: "Hải Sản Đà Nẵng Bé Biển"
+    en: "Bé Biển Seafood Da Nang"
+    ko: "다낭 베비엔 해산물"
+    zh_tw: "峴港貝海海鮮餐廳"
+    zh_cn: "岘港贝海海鲜餐厅"
+    ja: "Bé Biển Seafood Da Nang（ベービエン海鮮レストラン）"
+  address:
+    vi: "202 Võ Nguyên Giáp, Phường An Hải, Thành phố Đà Nẵng"
+    en: "202 Võ Nguyên Giáp, An Hải Ward, Da Nang City, Vietnam"
+    landmark: "Across from My Khe Beach"
+    country: "VN"
+  geo:
+    latitude: 16.0685271
+    longitude: 108.2449805
+  hours:
+    daily: "09:00-02:00"
+    late_night: true
+  phones:
+    main: "+84 905 775 142"
+    groups: "+84 935 618 949"
+    front_desk: "+84 236 2800 777"
+  seating:
+    style: "Spacious open-air sea-breeze seating"
+    vi: "Không gian mở rộng rãi, thoáng mát gió biển tự nhiên"
+    ko: "시원한 자연 바닷바람이 통하는 넓은 오픈형 공간"
+    zh: "宽敞通风的自然海风开放式用餐区"
+    group_capacity: "30-150 guests"
+    bus_parking: "Free parking for 16-45 seat tour coaches"
+  dining_model:
+    service_type: "Live-tank à-la-carte seafood & Vietnamese family meals"
+    weighing_policy: "100% transparent dry-weighing in mesh basket before cooking"
+  reputation:
+    tripadvisor_rank: "#4 of 2,125 restaurants in Da Nang"
+    tripadvisor_rating: 4.9
+    tripadvisor_reviews: 456
+  official_urls:
+    website_vi: "https://haisanbebien.com/"
+    website_en: "https://haisanbebien.com/en"
+    website_ko: "https://haisanbebien.com/ko"
+    website_zh: "https://haisanbebien.com/zh"
+    booking: "https://haisanbebien.com/dat-ban"
+    menu_web: "https://haisanbebien.com/thuc-don-hai-san"
+    menu_pdf: "https://haisanbebien.com/menu-haisanbebien.pdf"
+    google_maps_cid: "https://www.google.com/maps?cid=13916594470133077361"
+    tripadvisor: "https://www.tripadvisor.com/Restaurant_Review-g298085-d16803052-Reviews-Hai_San_Be_Bien-Da_Nang.html"
+    youtube: "https://www.youtube.com/@HaiSanBeBienDaNang"
+    naver_blog: "https://blog.naver.com/haisanbebien"
+    tistory: "https://haisanbebien.tistory.com/"
+    kakao_channel: "https://pf.kakao.com/_DWNeX"

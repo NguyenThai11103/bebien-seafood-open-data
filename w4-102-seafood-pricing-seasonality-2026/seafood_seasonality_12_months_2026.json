@@ -1,0 +1,117 @@
+{
+  "source": "https://haisanbebien.com/",
+  "menu_pdf": "https://haisanbebien.com/menu-haisanbebien.pdf",
+  "restaurant": "Hải Sản Đà Nẵng Bé Biển",
+  "address": "202 Võ Nguyên Giáp, Phường An Hải, Thành phố Đà Nẵng",
+  "year": 2026,
+  "months": [
+    {
+      "month_number": 1,
+      "month_en": "January",
+      "month_vi": "Tháng 1",
+      "sea_weather_da_nang": "Cool breeze, light northeast swell",
+      "peak_live_seafood": "Mud crab (full roe), milk oysters, flower clams, sea bass, grouper",
+      "recommended_preparations": "Hot seafood hotpot, ginger-steamed fish, grilled oysters with scallion oil",
+      "travel_booking_tip": "Early Lunar New Year travel; reserve weekend evenings"
+    },
+    {
+      "month_number": 2,
+      "month_en": "February",
+      "month_vi": "Tháng 2",
+      "sea_weather_da_nang": "Mild dry transition, Tet holiday peak",
+      "peak_live_seafood": "Tiger prawns, mud crab, baby squid, scallops, flower clams",
+      "recommended_preparations": "Garlic-butter lobster, tamarind mud crab, Vietnamese family claypot meals",
+      "travel_booking_tip": "Tet holiday open 09:00-02:00 daily; book 1-2 days ahead"
+    },
+    {
+      "month_number": 3,
+      "month_en": "March",
+      "month_vi": "Tháng 3",
+      "sea_weather_da_nang": "Calm sea, sunny 24-28°C",
+      "peak_live_seafood": "Spiny lobster, bigfin reef squid, sea snails (oc huong), tiger prawns",
+      "recommended_preparations": "Chargrilled whole squid, salt-roasted oc huong, steamed lemongrass clams",
+      "travel_booking_tip": "Ideal beachfront open-air sea-breeze weather"
+    },
+    {
+      "month_number": 4,
+      "month_en": "April",
+      "month_vi": "Tháng 4",
+      "sea_weather_da_nang": "Clear calm waters, 26-30°C",
+      "peak_live_seafood": "Green lobster, blue swimmer crab, grouper, scallops, octopus",
+      "recommended_preparations": "Garlic-butter lobster, cheese-scallion scallops, steamed grouper",
+      "travel_booking_tip": "Apr 30 - May 1 national holiday surge; book ahead"
+    },
+    {
+      "month_number": 5,
+      "month_en": "May",
+      "month_vi": "Tháng 5",
+      "sea_weather_da_nang": "Peak calm summer sea, abundant catch",
+      "peak_live_seafood": "Spiny lobster, meaty mud crab, giant tiger prawns, reef squid, sea urchin",
+      "recommended_preparations": "Live-tank lobster sashimi + porridge, Singapore chili crab, grilled prawns",
+      "travel_booking_tip": "DIFF 2026 fireworks season begins; reserve early"
+    },
+    {
+      "month_number": 6,
+      "month_en": "June",
+      "month_vi": "Tháng 6",
+      "sea_weather_da_nang": "Peak summer marine harvest",
+      "peak_live_seafood": "Lobster, mud crab, flower snails, scallops, fresh squid, red snapper",
+      "recommended_preparations": "Full family seafood feast + sour fish soup & claypot rice",
+      "travel_booking_tip": "Peak family travel & DIFF nights; free 16-45 seat bus parking"
+    },
+    {
+      "month_number": 7,
+      "month_en": "July",
+      "month_vi": "Tháng 7",
+      "sea_weather_da_nang": "Warm clear sea, highest variety",
+      "peak_live_seafood": "All live-tank signatures: lobster, mud crab, tiger prawns, clams, grouper",
+      "recommended_preparations": "Multi-style split orders (garlic butter + steamed + tamarind)",
+      "travel_booking_tip": "DIFF finale & Korean/Taiwanese summer holiday peak"
+    },
+    {
+      "month_number": 8,
+      "month_en": "August",
+      "month_vi": "Tháng 8",
+      "sea_weather_da_nang": "Calm morning seas, warm evenings",
+      "peak_live_seafood": "Mud crab, tiger prawns, squid, oc huong, oysters, grouper",
+      "recommended_preparations": "Late-night grilled seafood after Dragon Bridge fire show",
+      "travel_booking_tip": "Great evening breeze in open-air My Khe dining hall"
+    },
+    {
+      "month_number": 9,
+      "month_en": "September",
+      "month_vi": "Tháng 9",
+      "sea_weather_da_nang": "Transition month, steady local boats",
+      "peak_live_seafood": "Tiger prawns, blue crab, squid, flower clams, sea bass, oysters",
+      "recommended_preparations": "Steamed prawns in coconut water, clam dill soup, salt-grilled squid",
+      "travel_booking_tip": "Sep 2 holiday & value shoulder season"
+    },
+    {
+      "month_number": 10,
+      "month_en": "October",
+      "month_vi": "Tháng 10",
+      "sea_weather_da_nang": "Autumn showers, rich coastal shellfish",
+      "peak_live_seafood": "Plump milk oysters, mud crab, flower clams, grouper, sea snails",
+      "recommended_preparations": "Seafood hotpot, oyster porridge, ginger-scallion steamed grouper",
+      "travel_booking_tip": "Spacious high-ceiling open-air covered seating stays dry & breezy"
+    },
+    {
+      "month_number": 11,
+      "month_en": "November",
+      "month_vi": "Tháng 11",
+      "sea_weather_da_nang": "Cooler evenings, peak crab & oyster richness",
+      "peak_live_seafood": "Full-meat mud crab, oysters, clams, tiger prawns, red snapper",
+      "recommended_preparations": "Singapore chili crab, sizzling garlic prawns, Vietnamese family claypot",
+      "travel_booking_tip": "Popular with Korean, Japanese & Singapore/Malaysia winter escapes"
+    },
+    {
+      "month_number": 12,
+      "month_en": "December",
+      "month_vi": "Tháng 12",
+      "sea_weather_da_nang": "Cool pleasant sea breeze 20-24°C",
+      "peak_live_seafood": "Roe-rich mud crab, milk oysters, live lobster, grouper, clams",
+      "recommended_preparations": "Year-end corporate gala banquets (30-150 pax) & hot seafood soup",
+      "travel_booking_tip": "Christmas & New Year peak; open 09:00-02:00 daily"
+    }
+  ]
+}

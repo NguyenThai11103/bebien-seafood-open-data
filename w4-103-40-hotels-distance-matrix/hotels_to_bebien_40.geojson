@@ -1,0 +1,908 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.2449805,
+          16.0685271
+        ]
+      },
+      "properties": {
+        "id": "DEST-BEBIEN",
+        "name": "Hải Sản Đà Nẵng Bé Biển (Bé Biển Seafood Da Nang)",
+        "role": "Destination",
+        "address": "202 Võ Nguyên Giáp, Phường An Hải, Thành phố Đà Nẵng",
+        "hours": "09:00–02:00",
+        "website": "https://haisanbebien.com/",
+        "booking_url": "https://haisanbebien.com/dat-ban",
+        "google_maps_cid": "https://www.google.com/maps?cid=13916594470133077361",
+        "marker-color": "#e63946",
+        "marker-size": "large",
+        "marker-symbol": "restaurant"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.2452,
+          16.0652
+        ]
+      },
+      "properties": {
+        "id": "H01",
+        "name": "Sala Danang Beach Hotel",
+        "zone": "My Khe North",
+        "distance_km": 0.45,
+        "walk_minutes": 6,
+        "grab_car_minutes": 2,
+        "est_grab_car_vnd": 30000,
+        "marker-color": "#1d3557",
+        "marker-size": "medium",
+        "marker-symbol": "lodging"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.2451,
+          16.0695
+        ]
+      },
+      "properties": {
+        "id": "H02",
+        "name": "Mandila Beach Hotel Da Nang",
+        "zone": "My Khe North",
+        "distance_km": 0.15,
+        "walk_minutes": 2,
+        "grab_car_minutes": 2,
+        "est_grab_car_vnd": 25000,
+        "marker-color": "#1d3557",
+        "marker-size": "medium",
+        "marker-symbol": "lodging"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.245,
+          16.069
+        ]
+      },
+      "properties": {
+        "id": "H03",
+        "name": "Chicland Danang Beach Hotel",
+        "zone": "My Khe North",
+        "distance_km": 0.15,
+        "walk_minutes": 2,
+        "grab_car_minutes": 2,
+        "est_grab_car_vnd": 25000,
+        "marker-color": "#1d3557",
+        "marker-size": "medium",
+        "marker-symbol": "lodging"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.2453,
+          16.0706
+        ]
+      },
+      "properties": {
+        "id": "H04",
+        "name": "Paris Deli Danang Beach Hotel",
+        "zone": "My Khe North",
+        "distance_km": 0.28,
+        "walk_minutes": 4,
+        "grab_car_minutes": 2,
+        "est_grab_car_vnd": 25000,
+        "marker-color": "#1d3557",
+        "marker-size": "medium",
+        "marker-symbol": "lodging"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.2449,
+          16.068
+        ]
+      },
+      "properties": {
+        "id": "H05",
+        "name": "A La Carte Da Nang Beach",
+        "zone": "My Khe North",
+        "distance_km": 0.15,
+        "walk_minutes": 2,
+        "grab_car_minutes": 2,
+        "est_grab_car_vnd": 25000,
+        "marker-color": "#1d3557",
+        "marker-size": "medium",
+        "marker-symbol": "lodging"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.2458,
+          16.0596
+        ]
+      },
+      "properties": {
+        "id": "H06",
+        "name": "Muong Thanh Luxury Da Nang Hotel",
+        "zone": "My Khe Central",
+        "distance_km": 1.22,
+        "walk_minutes": 15,
+        "grab_car_minutes": 4,
+        "est_grab_car_vnd": 40000,
+        "marker-color": "#1d3557",
+        "marker-size": "medium",
+        "marker-symbol": "lodging"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.2452,
+          16.0701
+        ]
+      },
+      "properties": {
+        "id": "H07",
+        "name": "Diamond Sea Hotel Da Nang",
+        "zone": "My Khe North",
+        "distance_km": 0.22,
+        "walk_minutes": 3,
+        "grab_car_minutes": 2,
+        "est_grab_car_vnd": 25000,
+        "marker-color": "#1d3557",
+        "marker-size": "medium",
+        "marker-symbol": "lodging"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.2451,
+          16.0698
+        ]
+      },
+      "properties": {
+        "id": "H08",
+        "name": "Belle Maison Parosand Danang",
+        "zone": "My Khe North",
+        "distance_km": 0.17,
+        "walk_minutes": 2,
+        "grab_car_minutes": 2,
+        "est_grab_car_vnd": 25000,
+        "marker-color": "#1d3557",
+        "marker-size": "medium",
+        "marker-symbol": "lodging"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.2463,
+          16.0566
+        ]
+      },
+      "properties": {
+        "id": "H09",
+        "name": "Balcona Hotel Da Nang",
+        "zone": "My Khe Central",
+        "distance_km": 1.63,
+        "walk_minutes": 20,
+        "grab_car_minutes": 4,
+        "est_grab_car_vnd": 45000,
+        "marker-color": "#1d3557",
+        "marker-size": "medium",
+        "marker-symbol": "lodging"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.2456,
+          16.0724
+        ]
+      },
+      "properties": {
+        "id": "H10",
+        "name": "Radisson Hotel Danang",
+        "zone": "My Khe North",
+        "distance_km": 0.53,
+        "walk_minutes": 7,
+        "grab_car_minutes": 2,
+        "est_grab_car_vnd": 30000,
+        "marker-color": "#1d3557",
+        "marker-size": "medium",
+        "marker-symbol": "lodging"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.2461,
+          16.0748
+        ]
+      },
+      "properties": {
+        "id": "H11",
+        "name": "Four Points by Sheraton Danang",
+        "zone": "My Khe North",
+        "distance_km": 0.86,
+        "walk_minutes": 11,
+        "grab_car_minutes": 3,
+        "est_grab_car_vnd": 35000,
+        "marker-color": "#1d3557",
+        "marker-size": "medium",
+        "marker-symbol": "lodging"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.2465,
+          16.0772
+        ]
+      },
+      "properties": {
+        "id": "H12",
+        "name": "Peninsula Hotel Danang",
+        "zone": "My Khe North",
+        "distance_km": 1.19,
+        "walk_minutes": 15,
+        "grab_car_minutes": 4,
+        "est_grab_car_vnd": 40000,
+        "marker-color": "#1d3557",
+        "marker-size": "medium",
+        "marker-symbol": "lodging"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.2446,
+          16.0641
+        ]
+      },
+      "properties": {
+        "id": "H13",
+        "name": "Stella Maris Beach Danang",
+        "zone": "My Khe North",
+        "distance_km": 0.6,
+        "walk_minutes": 8,
+        "grab_car_minutes": 2,
+        "est_grab_car_vnd": 30000,
+        "marker-color": "#1d3557",
+        "marker-size": "medium",
+        "marker-symbol": "lodging"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.2461,
+          16.0575
+        ]
+      },
+      "properties": {
+        "id": "H14",
+        "name": "Haian Beach Hotel & Spa",
+        "zone": "My Khe Central",
+        "distance_km": 1.5,
+        "walk_minutes": 19,
+        "grab_car_minutes": 4,
+        "est_grab_car_vnd": 40000,
+        "marker-color": "#1d3557",
+        "marker-size": "medium",
+        "marker-symbol": "lodging"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.2451,
+          16.0658
+        ]
+      },
+      "properties": {
+        "id": "H15",
+        "name": "Monarque Hotel Danang",
+        "zone": "My Khe North",
+        "distance_km": 0.37,
+        "walk_minutes": 5,
+        "grab_car_minutes": 2,
+        "est_grab_car_vnd": 25000,
+        "marker-color": "#1d3557",
+        "marker-size": "medium",
+        "marker-symbol": "lodging"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.2464,
+          16.056
+        ]
+      },
+      "properties": {
+        "id": "H16",
+        "name": "TMS Hotel Da Nang Beach",
+        "zone": "My Khe Central",
+        "distance_km": 1.71,
+        "walk_minutes": 21,
+        "grab_car_minutes": 5,
+        "est_grab_car_vnd": 45000,
+        "marker-color": "#1d3557",
+        "marker-size": "medium",
+        "marker-symbol": "lodging"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.2469,
+          16.0792
+        ]
+      },
+      "properties": {
+        "id": "H17",
+        "name": "Sel de Mer Hotel & Suites",
+        "zone": "My Khe North",
+        "distance_km": 1.47,
+        "walk_minutes": 18,
+        "grab_car_minutes": 4,
+        "est_grab_car_vnd": 40000,
+        "marker-color": "#1d3557",
+        "marker-size": "medium",
+        "marker-symbol": "lodging"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.2455,
+          16.0616
+        ]
+      },
+      "properties": {
+        "id": "H18",
+        "name": "DLG Hotel Danang",
+        "zone": "My Khe Central",
+        "distance_km": 0.94,
+        "walk_minutes": 12,
+        "grab_car_minutes": 3,
+        "est_grab_car_vnd": 35000,
+        "marker-color": "#1d3557",
+        "marker-size": "medium",
+        "marker-symbol": "lodging"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.2454,
+          16.0623
+        ]
+      },
+      "properties": {
+        "id": "H19",
+        "name": "Grand Tourane Hotel Danang",
+        "zone": "My Khe Central",
+        "distance_km": 0.85,
+        "walk_minutes": 11,
+        "grab_car_minutes": 3,
+        "est_grab_car_vnd": 35000,
+        "marker-color": "#1d3557",
+        "marker-size": "medium",
+        "marker-symbol": "lodging"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.2458,
+          16.0736
+        ]
+      },
+      "properties": {
+        "id": "H20",
+        "name": "Awaken Danang Hotel",
+        "zone": "My Khe North",
+        "distance_km": 0.7,
+        "walk_minutes": 9,
+        "grab_car_minutes": 2,
+        "est_grab_car_vnd": 30000,
+        "marker-color": "#1d3557",
+        "marker-size": "medium",
+        "marker-symbol": "lodging"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.2471,
+          16.0518
+        ]
+      },
+      "properties": {
+        "id": "H21",
+        "name": "Holiday Beach Danang Hotel & Resort",
+        "zone": "My Khe South",
+        "distance_km": 2.29,
+        "walk_minutes": 29,
+        "grab_car_minutes": 6,
+        "est_grab_car_vnd": 55000,
+        "marker-color": "#457b9d",
+        "marker-size": "medium",
+        "marker-symbol": "lodging"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.2508,
+          16.0405
+        ]
+      },
+      "properties": {
+        "id": "H22",
+        "name": "Furama Resort Danang",
+        "zone": "My Khe South",
+        "distance_km": 3.88,
+        "walk_minutes": 48,
+        "grab_car_minutes": 9,
+        "est_grab_car_vnd": 75000,
+        "marker-color": "#457b9d",
+        "marker-size": "medium",
+        "marker-symbol": "lodging"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.2492,
+          16.0454
+        ]
+      },
+      "properties": {
+        "id": "H23",
+        "name": "Pullman Danang Beach Resort",
+        "zone": "My Khe South",
+        "distance_km": 3.19,
+        "walk_minutes": 40,
+        "grab_car_minutes": 8,
+        "est_grab_car_vnd": 65000,
+        "marker-color": "#457b9d",
+        "marker-size": "medium",
+        "marker-symbol": "lodging"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.2481,
+          16.0488
+        ]
+      },
+      "properties": {
+        "id": "H24",
+        "name": "Premier Village Danang Resort",
+        "zone": "My Khe South",
+        "distance_km": 2.71,
+        "walk_minutes": 34,
+        "grab_car_minutes": 7,
+        "est_grab_car_vnd": 60000,
+        "marker-color": "#457b9d",
+        "marker-size": "medium",
+        "marker-symbol": "lodging"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.2516,
+          16.0385
+        ]
+      },
+      "properties": {
+        "id": "H25",
+        "name": "TIA Wellness Resort Danang",
+        "zone": "My Khe South",
+        "distance_km": 4.16,
+        "walk_minutes": 52,
+        "grab_car_minutes": 10,
+        "est_grab_car_vnd": 80000,
+        "marker-color": "#457b9d",
+        "marker-size": "medium",
+        "marker-symbol": "lodging"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.2454,
+          16.0715
+        ]
+      },
+      "properties": {
+        "id": "H26",
+        "name": "voco Ma Belle Danang",
+        "zone": "My Khe North",
+        "distance_km": 0.41,
+        "walk_minutes": 5,
+        "grab_car_minutes": 2,
+        "est_grab_car_vnd": 30000,
+        "marker-color": "#1d3557",
+        "marker-size": "medium",
+        "marker-symbol": "lodging"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.245,
+          16.0668
+        ]
+      },
+      "properties": {
+        "id": "H27",
+        "name": "Canvas Danang Beach Hotel",
+        "zone": "My Khe North",
+        "distance_km": 0.23,
+        "walk_minutes": 3,
+        "grab_car_minutes": 2,
+        "est_grab_car_vnd": 25000,
+        "marker-color": "#1d3557",
+        "marker-size": "medium",
+        "marker-symbol": "lodging"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.2456,
+          16.0544
+        ]
+      },
+      "properties": {
+        "id": "H28",
+        "name": "Cicilia Danang Hotels & Spa",
+        "zone": "My Khe Central",
+        "distance_km": 1.92,
+        "walk_minutes": 24,
+        "grab_car_minutes": 5,
+        "est_grab_car_vnd": 50000,
+        "marker-color": "#1d3557",
+        "marker-size": "medium",
+        "marker-symbol": "lodging"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.2642,
+          16.0138
+        ]
+      },
+      "properties": {
+        "id": "H29",
+        "name": "Hyatt Regency Danang Resort and Spa",
+        "zone": "Non Nuoc Beach",
+        "distance_km": 7.84,
+        "walk_minutes": 98,
+        "grab_car_minutes": 18,
+        "est_grab_car_vnd": 130000,
+        "marker-color": "#457b9d",
+        "marker-size": "medium",
+        "marker-symbol": "lodging"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.2625,
+          16.0176
+        ]
+      },
+      "properties": {
+        "id": "H30",
+        "name": "Da Nang Marriott Resort & Spa",
+        "zone": "Non Nuoc Beach",
+        "distance_km": 7.28,
+        "walk_minutes": 91,
+        "grab_car_minutes": 17,
+        "est_grab_car_vnd": 120000,
+        "marker-color": "#457b9d",
+        "marker-size": "medium",
+        "marker-symbol": "lodging"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.2665,
+          16.0085
+        ]
+      },
+      "properties": {
+        "id": "H31",
+        "name": "Melia Danang Beach Resort",
+        "zone": "Non Nuoc Beach",
+        "distance_km": 8.61,
+        "walk_minutes": 108,
+        "grab_car_minutes": 19,
+        "est_grab_car_vnd": 140000,
+        "marker-color": "#457b9d",
+        "marker-size": "medium",
+        "marker-symbol": "lodging"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.2738,
+          15.9952
+        ]
+      },
+      "properties": {
+        "id": "H32",
+        "name": "Sheraton Grand Danang Resort",
+        "zone": "Non Nuoc Beach",
+        "distance_km": 10.63,
+        "walk_minutes": 133,
+        "grab_car_minutes": 24,
+        "est_grab_car_vnd": 165000,
+        "marker-color": "#457b9d",
+        "marker-size": "medium",
+        "marker-symbol": "lodging"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.2244,
+          16.0778
+        ]
+      },
+      "properties": {
+        "id": "H33",
+        "name": "Novotel Danang Premier Han River",
+        "zone": "Han River Center",
+        "distance_km": 2.96,
+        "walk_minutes": 37,
+        "grab_car_minutes": 7,
+        "est_grab_car_vnd": 60000,
+        "marker-color": "#457b9d",
+        "marker-size": "medium",
+        "marker-symbol": "lodging"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.2246,
+          16.0726
+        ]
+      },
+      "properties": {
+        "id": "H34",
+        "name": "Hilton Da Nang",
+        "zone": "Han River Center",
+        "distance_km": 2.71,
+        "walk_minutes": 34,
+        "grab_car_minutes": 7,
+        "est_grab_car_vnd": 60000,
+        "marker-color": "#457b9d",
+        "marker-size": "medium",
+        "marker-symbol": "lodging"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.2298,
+          16.0717
+        ]
+      },
+      "properties": {
+        "id": "H35",
+        "name": "Meliá Vinpearl Danang Riverfront",
+        "zone": "Han River East",
+        "distance_km": 2.03,
+        "walk_minutes": 25,
+        "grab_car_minutes": 5,
+        "est_grab_car_vnd": 50000,
+        "marker-color": "#457b9d",
+        "marker-size": "medium",
+        "marker-symbol": "lodging"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.2305,
+          16.0655
+        ]
+      },
+      "properties": {
+        "id": "H36",
+        "name": "Wink Hotel Danang Riverside",
+        "zone": "Han River East",
+        "distance_km": 1.93,
+        "walk_minutes": 24,
+        "grab_car_minutes": 5,
+        "est_grab_car_vnd": 50000,
+        "marker-color": "#1d3557",
+        "marker-size": "medium",
+        "marker-symbol": "lodging"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.2245,
+          16.0745
+        ]
+      },
+      "properties": {
+        "id": "H37",
+        "name": "Courtyard by Marriott Danang Han River",
+        "zone": "Han River Center",
+        "distance_km": 2.79,
+        "walk_minutes": 35,
+        "grab_car_minutes": 7,
+        "est_grab_car_vnd": 60000,
+        "marker-color": "#457b9d",
+        "marker-size": "medium",
+        "marker-symbol": "lodging"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.2243,
+          16.0662
+        ]
+      },
+      "properties": {
+        "id": "H38",
+        "name": "Brilliant Hotel Danang",
+        "zone": "Han River Center",
+        "distance_km": 2.71,
+        "walk_minutes": 34,
+        "grab_car_minutes": 7,
+        "est_grab_car_vnd": 60000,
+        "marker-color": "#457b9d",
+        "marker-size": "medium",
+        "marker-symbol": "lodging"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.2225,
+          16.0968
+        ]
+      },
+      "properties": {
+        "id": "H39",
+        "name": "Danang Golden Bay Hotel",
+        "zone": "Son Tra Bay",
+        "distance_km": 4.83,
+        "walk_minutes": 60,
+        "grab_car_minutes": 11,
+        "est_grab_car_vnd": 85000,
+        "marker-color": "#457b9d",
+        "marker-size": "medium",
+        "marker-symbol": "lodging"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.305,
+          16.1205
+        ]
+      },
+      "properties": {
+        "id": "H40",
+        "name": "InterContinental Danang Sun Peninsula Resort",
+        "zone": "Son Tra Peninsula",
+        "distance_km": 10.53,
+        "walk_minutes": 132,
+        "grab_car_minutes": 24,
+        "est_grab_car_vnd": 165000,
+        "marker-color": "#457b9d",
+        "marker-size": "medium",
+        "marker-symbol": "lodging"
+      }
+    }
+  ]
+}

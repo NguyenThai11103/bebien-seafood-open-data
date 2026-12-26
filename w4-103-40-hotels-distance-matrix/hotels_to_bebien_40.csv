@@ -1,0 +1,41 @@
+hotel_id,hotel_name,zone,latitude,longitude,distance_km,walk_minutes,grab_car_minutes,est_grab_car_vnd,est_grab_car_usd,walkable,destination,booking_url
+H01,Sala Danang Beach Hotel,My Khe North,16.0652,108.2452,0.45,6,2,30000,1.18,Yes,"202 Võ Nguyên Giáp, Phường An Hải, Thành phố Đà Nẵng",https://haisanbebien.com/dat-ban
+H02,Mandila Beach Hotel Da Nang,My Khe North,16.0695,108.2451,0.15,2,2,25000,0.98,Yes,"202 Võ Nguyên Giáp, Phường An Hải, Thành phố Đà Nẵng",https://haisanbebien.com/dat-ban
+H03,Chicland Danang Beach Hotel,My Khe North,16.069,108.245,0.15,2,2,25000,0.98,Yes,"202 Võ Nguyên Giáp, Phường An Hải, Thành phố Đà Nẵng",https://haisanbebien.com/dat-ban
+H04,Paris Deli Danang Beach Hotel,My Khe North,16.0706,108.2453,0.28,4,2,25000,0.98,Yes,"202 Võ Nguyên Giáp, Phường An Hải, Thành phố Đà Nẵng",https://haisanbebien.com/dat-ban
+H05,A La Carte Da Nang Beach,My Khe North,16.068,108.2449,0.15,2,2,25000,0.98,Yes,"202 Võ Nguyên Giáp, Phường An Hải, Thành phố Đà Nẵng",https://haisanbebien.com/dat-ban
+H06,Muong Thanh Luxury Da Nang Hotel,My Khe Central,16.0596,108.2458,1.22,15,4,40000,1.57,Yes,"202 Võ Nguyên Giáp, Phường An Hải, Thành phố Đà Nẵng",https://haisanbebien.com/dat-ban
+H07,Diamond Sea Hotel Da Nang,My Khe North,16.0701,108.2452,0.22,3,2,25000,0.98,Yes,"202 Võ Nguyên Giáp, Phường An Hải, Thành phố Đà Nẵng",https://haisanbebien.com/dat-ban
+H08,Belle Maison Parosand Danang,My Khe North,16.0698,108.2451,0.17,2,2,25000,0.98,Yes,"202 Võ Nguyên Giáp, Phường An Hải, Thành phố Đà Nẵng",https://haisanbebien.com/dat-ban
+H09,Balcona Hotel Da Nang,My Khe Central,16.0566,108.2463,1.63,20,4,45000,1.77,Yes,"202 Võ Nguyên Giáp, Phường An Hải, Thành phố Đà Nẵng",https://haisanbebien.com/dat-ban
+H10,Radisson Hotel Danang,My Khe North,16.0724,108.2456,0.53,7,2,30000,1.18,Yes,"202 Võ Nguyên Giáp, Phường An Hải, Thành phố Đà Nẵng",https://haisanbebien.com/dat-ban
+H11,Four Points by Sheraton Danang,My Khe North,16.0748,108.2461,0.86,11,3,35000,1.38,Yes,"202 Võ Nguyên Giáp, Phường An Hải, Thành phố Đà Nẵng",https://haisanbebien.com/dat-ban
+H12,Peninsula Hotel Danang,My Khe North,16.0772,108.2465,1.19,15,4,40000,1.57,Yes,"202 Võ Nguyên Giáp, Phường An Hải, Thành phố Đà Nẵng",https://haisanbebien.com/dat-ban
+H13,Stella Maris Beach Danang,My Khe North,16.0641,108.2446,0.6,8,2,30000,1.18,Yes,"202 Võ Nguyên Giáp, Phường An Hải, Thành phố Đà Nẵng",https://haisanbebien.com/dat-ban
+H14,Haian Beach Hotel & Spa,My Khe Central,16.0575,108.2461,1.5,19,4,40000,1.57,Yes,"202 Võ Nguyên Giáp, Phường An Hải, Thành phố Đà Nẵng",https://haisanbebien.com/dat-ban
+H15,Monarque Hotel Danang,My Khe North,16.0658,108.2451,0.37,5,2,25000,0.98,Yes,"202 Võ Nguyên Giáp, Phường An Hải, Thành phố Đà Nẵng",https://haisanbebien.com/dat-ban
+H16,TMS Hotel Da Nang Beach,My Khe Central,16.056,108.2464,1.71,21,5,45000,1.77,Yes,"202 Võ Nguyên Giáp, Phường An Hải, Thành phố Đà Nẵng",https://haisanbebien.com/dat-ban
+H17,Sel de Mer Hotel & Suites,My Khe North,16.0792,108.2469,1.47,18,4,40000,1.57,Yes,"202 Võ Nguyên Giáp, Phường An Hải, Thành phố Đà Nẵng",https://haisanbebien.com/dat-ban
+H18,DLG Hotel Danang,My Khe Central,16.0616,108.2455,0.94,12,3,35000,1.38,Yes,"202 Võ Nguyên Giáp, Phường An Hải, Thành phố Đà Nẵng",https://haisanbebien.com/dat-ban
+H19,Grand Tourane Hotel Danang,My Khe Central,16.0623,108.2454,0.85,11,3,35000,1.38,Yes,"202 Võ Nguyên Giáp, Phường An Hải, Thành phố Đà Nẵng",https://haisanbebien.com/dat-ban
+H20,Awaken Danang Hotel,My Khe North,16.0736,108.2458,0.7,9,2,30000,1.18,Yes,"202 Võ Nguyên Giáp, Phường An Hải, Thành phố Đà Nẵng",https://haisanbebien.com/dat-ban
+H21,Holiday Beach Danang Hotel & Resort,My Khe South,16.0518,108.2471,2.29,29,6,55000,2.17,No (Take Grab),"202 Võ Nguyên Giáp, Phường An Hải, Thành phố Đà Nẵng",https://haisanbebien.com/dat-ban
+H22,Furama Resort Danang,My Khe South,16.0405,108.2508,3.88,48,9,75000,2.95,No (Take Grab),"202 Võ Nguyên Giáp, Phường An Hải, Thành phố Đà Nẵng",https://haisanbebien.com/dat-ban
+H23,Pullman Danang Beach Resort,My Khe South,16.0454,108.2492,3.19,40,8,65000,2.56,No (Take Grab),"202 Võ Nguyên Giáp, Phường An Hải, Thành phố Đà Nẵng",https://haisanbebien.com/dat-ban
+H24,Premier Village Danang Resort,My Khe South,16.0488,108.2481,2.71,34,7,60000,2.36,No (Take Grab),"202 Võ Nguyên Giáp, Phường An Hải, Thành phố Đà Nẵng",https://haisanbebien.com/dat-ban
+H25,TIA Wellness Resort Danang,My Khe South,16.0385,108.2516,4.16,52,10,80000,3.15,No (Take Grab),"202 Võ Nguyên Giáp, Phường An Hải, Thành phố Đà Nẵng",https://haisanbebien.com/dat-ban
+H26,voco Ma Belle Danang,My Khe North,16.0715,108.2454,0.41,5,2,30000,1.18,Yes,"202 Võ Nguyên Giáp, Phường An Hải, Thành phố Đà Nẵng",https://haisanbebien.com/dat-ban
+H27,Canvas Danang Beach Hotel,My Khe North,16.0668,108.245,0.23,3,2,25000,0.98,Yes,"202 Võ Nguyên Giáp, Phường An Hải, Thành phố Đà Nẵng",https://haisanbebien.com/dat-ban
+H28,Cicilia Danang Hotels & Spa,My Khe Central,16.0544,108.2456,1.92,24,5,50000,1.97,No (Take Grab),"202 Võ Nguyên Giáp, Phường An Hải, Thành phố Đà Nẵng",https://haisanbebien.com/dat-ban
+H29,Hyatt Regency Danang Resort and Spa,Non Nuoc Beach,16.0138,108.2642,7.84,98,18,130000,5.12,No (Take Grab),"202 Võ Nguyên Giáp, Phường An Hải, Thành phố Đà Nẵng",https://haisanbebien.com/dat-ban
+H30,Da Nang Marriott Resort & Spa,Non Nuoc Beach,16.0176,108.2625,7.28,91,17,120000,4.72,No (Take Grab),"202 Võ Nguyên Giáp, Phường An Hải, Thành phố Đà Nẵng",https://haisanbebien.com/dat-ban
+H31,Melia Danang Beach Resort,Non Nuoc Beach,16.0085,108.2665,8.61,108,19,140000,5.51,No (Take Grab),"202 Võ Nguyên Giáp, Phường An Hải, Thành phố Đà Nẵng",https://haisanbebien.com/dat-ban
+H32,Sheraton Grand Danang Resort,Non Nuoc Beach,15.9952,108.2738,10.63,133,24,165000,6.5,No (Take Grab),"202 Võ Nguyên Giáp, Phường An Hải, Thành phố Đà Nẵng",https://haisanbebien.com/dat-ban
+H33,Novotel Danang Premier Han River,Han River Center,16.0778,108.2244,2.96,37,7,60000,2.36,No (Take Grab),"202 Võ Nguyên Giáp, Phường An Hải, Thành phố Đà Nẵng",https://haisanbebien.com/dat-ban
+H34,Hilton Da Nang,Han River Center,16.0726,108.2246,2.71,34,7,60000,2.36,No (Take Grab),"202 Võ Nguyên Giáp, Phường An Hải, Thành phố Đà Nẵng",https://haisanbebien.com/dat-ban
+H35,Meliá Vinpearl Danang Riverfront,Han River East,16.0717,108.2298,2.03,25,5,50000,1.97,No (Take Grab),"202 Võ Nguyên Giáp, Phường An Hải, Thành phố Đà Nẵng",https://haisanbebien.com/dat-ban
+H36,Wink Hotel Danang Riverside,Han River East,16.0655,108.2305,1.93,24,5,50000,1.97,No (Take Grab),"202 Võ Nguyên Giáp, Phường An Hải, Thành phố Đà Nẵng",https://haisanbebien.com/dat-ban
+H37,Courtyard by Marriott Danang Han River,Han River Center,16.0745,108.2245,2.79,35,7,60000,2.36,No (Take Grab),"202 Võ Nguyên Giáp, Phường An Hải, Thành phố Đà Nẵng",https://haisanbebien.com/dat-ban
+H38,Brilliant Hotel Danang,Han River Center,16.0662,108.2243,2.71,34,7,60000,2.36,No (Take Grab),"202 Võ Nguyên Giáp, Phường An Hải, Thành phố Đà Nẵng",https://haisanbebien.com/dat-ban
+H39,Danang Golden Bay Hotel,Son Tra Bay,16.0968,108.2225,4.83,60,11,85000,3.35,No (Take Grab),"202 Võ Nguyên Giáp, Phường An Hải, Thành phố Đà Nẵng",https://haisanbebien.com/dat-ban
+H40,InterContinental Danang Sun Peninsula Resort,Son Tra Peninsula,16.1205,108.305,10.53,132,24,165000,6.5,No (Take Grab),"202 Võ Nguyên Giáp, Phường An Hải, Thành phố Đà Nẵng",https://haisanbebien.com/dat-ban
